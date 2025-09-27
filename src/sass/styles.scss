@@ -1,1 +1,8 @@
 @use './app' as app;
+
+body {
+  font-family: Arial, sans-serif;
+}
+.hidden {
+  display: none;
+}

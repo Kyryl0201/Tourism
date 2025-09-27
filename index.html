@@ -33,5 +33,41 @@
   </head>
   <body>
     <div id="app"></div>
+    <!-- Модалка регистрации -->
+  <div id="cabinetModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+    <div class="bg-white p-6 rounded-lg w-96">
+      <h2 class="text-xl font-bold mb-4">Регистрация</h2>
+      <form id="registerForm" class="space-y-3">
+        <input type="text" id="name" placeholder="Имя" class="border w-full p-2 rounded" required>
+        <input type="email" id="email" placeholder="Email" class="border w-full p-2 rounded" required>
+        <input type="password" id="password" placeholder="Пароль" class="border w-full p-2 rounded" required>
+        <input type="file" id="photo" accept="image/*" class="border w-full p-2 rounded">
+
+        <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded w-full">
+          Зарегистрироваться
+        </button>
+      </form>
+      <button id="closeCabinet" class="mt-4 text-red-600">Закрыть</button>
+    </div>
+  </div>
+
+  <!-- Модалка профиля -->
+  <div id="profileModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+    <div class="bg-white p-6 rounded-lg w-96">
+      <h2 class="text-xl font-bold mb-4">Мой профиль</h2>
+      
+      <div class="flex flex-col items-center space-y-3">
+        <img id="profilePhoto" src="" alt="Avatar" class="w-24 h-24 rounded-full object-cover border">
+        <input type="file" id="newPhoto" accept="image/*" class="hidden">
+        <button id="changePhotoBtn" class="bg-gray-200 px-3 py-1 rounded">Сменить фото</button>
+
+        <p><strong>Имя:</strong> <span id="profileName"></span></p>
+        <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+
+        <button id="changePasswordBtn" class="bg-blue-600 text-white px-4 py-2 rounded">Сменить пароль</button>
+        <button id="closeProfile" class="mt-4 text-red-600">Закрыть</button>
+      </div>
+    </div>
+  </div>
   </body>
 </html>
