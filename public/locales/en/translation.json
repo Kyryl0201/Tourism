@@ -1,0 +1,9 @@
+{
+  "home": "Home",
+  "about": "About us",
+  "contacts": "Contacts",
+  "cabinet": "My Cabinet",
+  "login": "Login",
+  "logout": "Logout",
+  "welcome": "Welcome, {{name}}"
+}

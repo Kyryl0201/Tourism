@@ -1,0 +1,9 @@
+{
+  "home": "Domů",
+  "about": "O nás",
+  "contacts": "Kontakty",
+  "cabinet": "Můj účet",
+  "login": "Přihlásit se",
+  "logout": "Odhlásit se",
+  "welcome": "Vítejte, {{name}}"
+}
